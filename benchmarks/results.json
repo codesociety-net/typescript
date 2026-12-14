@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "timestamp": "2026-12-07T17:44:13.389Z",
+    "timestamp": "2026-12-14T23:44:01.814Z",
     "runtime": "Node.js v22.23.5",
     "compiler": "TypeScript 5.6",
     "os": "linux"
@@ -8,354 +8,354 @@
   "patterns": {
     "evaluator-optimizer": {
       "production": {
-        "opsPerSec": 26945514,
-        "avgTimeNs": 38,
-        "samples": 26193188
+        "opsPerSec": 22632548,
+        "avgTimeNs": 45,
+        "samples": 21980638
       }
     },
     "multi-agent": {
       "conceptual": {
-        "opsPerSec": 20315320,
-        "avgTimeNs": 56,
-        "samples": 17866102
+        "opsPerSec": 14601724,
+        "avgTimeNs": 80,
+        "samples": 12508508
       },
       "production": {
-        "opsPerSec": 21837970,
-        "avgTimeNs": 47,
-        "samples": 21059163
+        "opsPerSec": 16750448,
+        "avgTimeNs": 61,
+        "samples": 16404190
       }
     },
     "plan-and-execute": {
       "production": {
-        "opsPerSec": 22019615,
-        "avgTimeNs": 47,
-        "samples": 21404725
+        "opsPerSec": 16643987,
+        "avgTimeNs": 68,
+        "samples": 14629868
       }
     },
     "react-agent": {
       "conceptual": {
-        "opsPerSec": 23960524,
-        "avgTimeNs": 43,
-        "samples": 23319971
+        "opsPerSec": 18764656,
+        "avgTimeNs": 55,
+        "samples": 18217230
       },
       "production": {
-        "opsPerSec": 22237570,
-        "avgTimeNs": 50,
-        "samples": 20066207
+        "opsPerSec": 17769289,
+        "avgTimeNs": 70,
+        "samples": 14349035
       }
     },
     "tool-use": {
       "conceptual": {
-        "opsPerSec": 20602981,
-        "avgTimeNs": 53,
-        "samples": 18940078
+        "opsPerSec": 14581009,
+        "avgTimeNs": 77,
+        "samples": 13032412
       },
       "production": {
-        "opsPerSec": 17504064,
-        "avgTimeNs": 62,
-        "samples": 16014629
+        "opsPerSec": 12667460,
+        "avgTimeNs": 97,
+        "samples": 10286433
       }
     },
     "chain-of-responsibility": {
       "conceptual": {
-        "opsPerSec": 21452097,
-        "avgTimeNs": 48,
-        "samples": 20987316
+        "opsPerSec": 16471568,
+        "avgTimeNs": 62,
+        "samples": 16156195
       },
       "production": {
-        "opsPerSec": 23972555,
-        "avgTimeNs": 43,
-        "samples": 23017274
+        "opsPerSec": 18564376,
+        "avgTimeNs": 56,
+        "samples": 17976608
       }
     },
     "command": {
       "conceptual": {
-        "opsPerSec": 24050630,
-        "avgTimeNs": 43,
-        "samples": 23527483
+        "opsPerSec": 18610032,
+        "avgTimeNs": 55,
+        "samples": 18173946
       },
       "production": {
-        "opsPerSec": 18736815,
-        "avgTimeNs": 62,
-        "samples": 16221291
+        "opsPerSec": 14290548,
+        "avgTimeNs": 87,
+        "samples": 11524735
       }
     },
     "iterator": {
       "conceptual": {
-        "opsPerSec": 22441645,
-        "avgTimeNs": 46,
-        "samples": 21516742
+        "opsPerSec": 16869497,
+        "avgTimeNs": 61,
+        "samples": 16522678
       },
       "production": {
-        "opsPerSec": 21916176,
-        "avgTimeNs": 47,
-        "samples": 21297941
+        "opsPerSec": 16886591,
+        "avgTimeNs": 61,
+        "samples": 16450622
       }
     },
     "mediator": {
       "conceptual": {
-        "opsPerSec": 23376527,
-        "avgTimeNs": 45,
-        "samples": 22425491
+        "opsPerSec": 17645237,
+        "avgTimeNs": 58,
+        "samples": 17152562
       },
       "production": {
-        "opsPerSec": 21398936,
-        "avgTimeNs": 49,
-        "samples": 20292552
+        "opsPerSec": 16934118,
+        "avgTimeNs": 61,
+        "samples": 16290402
       }
     },
     "memento": {
       "conceptual": {
-        "opsPerSec": 24348949,
-        "avgTimeNs": 42,
-        "samples": 23824537
+        "opsPerSec": 18647639,
+        "avgTimeNs": 55,
+        "samples": 18181677
       },
       "production": {
-        "opsPerSec": 3354659,
-        "avgTimeNs": 316,
-        "samples": 3159565
+        "opsPerSec": 2735548,
+        "avgTimeNs": 403,
+        "samples": 2480916
       }
     },
     "observer": {
       "conceptual": {
-        "opsPerSec": 23370849,
-        "avgTimeNs": 45,
-        "samples": 22247923
+        "opsPerSec": 18700282,
+        "avgTimeNs": 55,
+        "samples": 18179866
       },
       "production": {
-        "opsPerSec": 19608774,
-        "avgTimeNs": 54,
-        "samples": 18446515
+        "opsPerSec": 14571286,
+        "avgTimeNs": 77,
+        "samples": 13059941
       }
     },
     "state": {
       "conceptual": {
-        "opsPerSec": 23657093,
-        "avgTimeNs": 43,
-        "samples": 23175497
+        "opsPerSec": 18760231,
+        "avgTimeNs": 55,
+        "samples": 18346981
       },
       "production": {
-        "opsPerSec": 23774189,
-        "avgTimeNs": 44,
-        "samples": 22864429
+        "opsPerSec": 18824738,
+        "avgTimeNs": 54,
+        "samples": 18387308
       }
     },
     "strategy": {
       "conceptual": {
-        "opsPerSec": 23887635,
-        "avgTimeNs": 43,
-        "samples": 23193778
+        "opsPerSec": 18866142,
+        "avgTimeNs": 54,
+        "samples": 18459609
       },
       "production": {
-        "opsPerSec": 23423400,
-        "avgTimeNs": 44,
-        "samples": 22847966
+        "opsPerSec": 18731921,
+        "avgTimeNs": 55,
+        "samples": 18305118
       }
     },
     "template-method": {
       "conceptual": {
-        "opsPerSec": 23432228,
-        "avgTimeNs": 44,
-        "samples": 22884947
+        "opsPerSec": 19977881,
+        "avgTimeNs": 51,
+        "samples": 19558341
       },
       "production": {
-        "opsPerSec": 23193396,
-        "avgTimeNs": 44,
-        "samples": 22523737
+        "opsPerSec": 18592262,
+        "avgTimeNs": 56,
+        "samples": 17950405
       }
     },
     "visitor": {
       "conceptual": {
-        "opsPerSec": 22942254,
-        "avgTimeNs": 45,
-        "samples": 22336810
+        "opsPerSec": 17935837,
+        "avgTimeNs": 57,
+        "samples": 17523410
       },
       "production": {
-        "opsPerSec": 22337664,
-        "avgTimeNs": 46,
-        "samples": 21791544
+        "opsPerSec": 16850028,
+        "avgTimeNs": 61,
+        "samples": 16492165
       }
     },
     "mutex": {
       "conceptual": {
-        "opsPerSec": 23052540,
-        "avgTimeNs": 47,
-        "samples": 21079350
+        "opsPerSec": 18643990,
+        "avgTimeNs": 64,
+        "samples": 15610631
       },
       "production": {
-        "opsPerSec": 22335911,
-        "avgTimeNs": 46,
-        "samples": 21766114
+        "opsPerSec": 17201890,
+        "avgTimeNs": 60,
+        "samples": 16786204
       }
     },
     "producer-consumer": {
       "conceptual": {
-        "opsPerSec": 21536110,
-        "avgTimeNs": 48,
-        "samples": 20970548
+        "opsPerSec": 16703890,
+        "avgTimeNs": 63,
+        "samples": 15965774
       }
     },
     "semaphore": {
       "conceptual": {
-        "opsPerSec": 20973313,
-        "avgTimeNs": 53,
-        "samples": 19041336
+        "opsPerSec": 16313273,
+        "avgTimeNs": 75,
+        "samples": 13366940
       },
       "production": {
-        "opsPerSec": 21832318,
-        "avgTimeNs": 49,
-        "samples": 20245399
+        "opsPerSec": 17435870,
+        "avgTimeNs": 70,
+        "samples": 14306162
       }
     },
     "thread-pool": {
       "conceptual": {
-        "opsPerSec": 22568613,
-        "avgTimeNs": 51,
-        "samples": 19799707
+        "opsPerSec": 17387200,
+        "avgTimeNs": 71,
+        "samples": 14083368
       }
     },
     "abstract-factory": {
       "conceptual": {
-        "opsPerSec": 23705693,
-        "avgTimeNs": 43,
-        "samples": 23163007
+        "opsPerSec": 18802280,
+        "avgTimeNs": 54,
+        "samples": 18374057
       },
       "production": {
-        "opsPerSec": 23494418,
-        "avgTimeNs": 44,
-        "samples": 22946755
+        "opsPerSec": 18612442,
+        "avgTimeNs": 55,
+        "samples": 18145967
       }
     },
     "builder": {
       "conceptual": {
-        "opsPerSec": 24168044,
-        "avgTimeNs": 42,
-        "samples": 23605398
+        "opsPerSec": 18860944,
+        "avgTimeNs": 54,
+        "samples": 18434920
       },
       "production": {
-        "opsPerSec": 23475703,
-        "avgTimeNs": 47,
-        "samples": 21193762
+        "opsPerSec": 17052310,
+        "avgTimeNs": 68,
+        "samples": 14697726
       }
     },
     "factory-method": {
       "conceptual": {
-        "opsPerSec": 23629491,
-        "avgTimeNs": 43,
-        "samples": 23118860
+        "opsPerSec": 18823261,
+        "avgTimeNs": 54,
+        "samples": 18403660
       },
       "production": {
-        "opsPerSec": 24200456,
-        "avgTimeNs": 42,
-        "samples": 23596357
+        "opsPerSec": 18762005,
+        "avgTimeNs": 55,
+        "samples": 18342922
       }
     },
     "prototype": {
       "conceptual": {
-        "opsPerSec": 22436349,
-        "avgTimeNs": 46,
-        "samples": 21869813
+        "opsPerSec": 17632404,
+        "avgTimeNs": 58,
+        "samples": 17239654
       },
       "production": {
-        "opsPerSec": 8398203,
-        "avgTimeNs": 152,
-        "samples": 6558525
+        "opsPerSec": 5032125,
+        "avgTimeNs": 252,
+        "samples": 3967324
       }
     },
     "singleton": {
       "conceptual": {
-        "opsPerSec": 24105895,
-        "avgTimeNs": 43,
-        "samples": 23295300
+        "opsPerSec": 18821764,
+        "avgTimeNs": 54,
+        "samples": 18407539
       },
       "production": {
-        "opsPerSec": 22094495,
-        "avgTimeNs": 52,
-        "samples": 19355071
+        "opsPerSec": 17466078,
+        "avgTimeNs": 75,
+        "samples": 13248226
       }
     },
     "adapter": {
       "conceptual": {
-        "opsPerSec": 24573519,
-        "avgTimeNs": 42,
-        "samples": 23626654
+        "opsPerSec": 18334828,
+        "avgTimeNs": 56,
+        "samples": 17888701
       },
       "production": {
-        "opsPerSec": 24579117,
-        "avgTimeNs": 44,
-        "samples": 22800155
+        "opsPerSec": 18775985,
+        "avgTimeNs": 55,
+        "samples": 18347173
       }
     },
     "bridge": {
       "conceptual": {
-        "opsPerSec": 22776393,
-        "avgTimeNs": 45,
-        "samples": 22184207
+        "opsPerSec": 18294187,
+        "avgTimeNs": 56,
+        "samples": 17824282
       },
       "production": {
-        "opsPerSec": 20675697,
-        "avgTimeNs": 49,
-        "samples": 20256100
+        "opsPerSec": 15658582,
+        "avgTimeNs": 65,
+        "samples": 15315306
       }
     },
     "composite": {
       "conceptual": {
-        "opsPerSec": 23524302,
-        "avgTimeNs": 44,
-        "samples": 22959822
+        "opsPerSec": 18562048,
+        "avgTimeNs": 55,
+        "samples": 18123078
       },
       "production": {
-        "opsPerSec": 22337765,
-        "avgTimeNs": 54,
-        "samples": 18679364
+        "opsPerSec": 17753163,
+        "avgTimeNs": 80,
+        "samples": 12457063
       }
     },
     "decorator": {
       "conceptual": {
-        "opsPerSec": 23151968,
-        "avgTimeNs": 44,
-        "samples": 22571024
+        "opsPerSec": 17778041,
+        "avgTimeNs": 58,
+        "samples": 17267561
       },
       "production": {
-        "opsPerSec": 18536589,
-        "avgTimeNs": 56,
-        "samples": 17894917
+        "opsPerSec": 13590435,
+        "avgTimeNs": 76,
+        "samples": 13220938
       }
     },
     "facade": {
       "conceptual": {
-        "opsPerSec": 21727531,
-        "avgTimeNs": 48,
-        "samples": 21023325
+        "opsPerSec": 17225202,
+        "avgTimeNs": 61,
+        "samples": 16492374
       },
       "production": {
-        "opsPerSec": 23820605,
-        "avgTimeNs": 43,
-        "samples": 23209442
+        "opsPerSec": 18868783,
+        "avgTimeNs": 54,
+        "samples": 18466250
       }
     },
     "flyweight": {
       "conceptual": {
-        "opsPerSec": 23088577,
-        "avgTimeNs": 45,
-        "samples": 22073916
+        "opsPerSec": 17554359,
+        "avgTimeNs": 58,
+        "samples": 17160257
       },
       "production": {
-        "opsPerSec": 19792809,
-        "avgTimeNs": 56,
-        "samples": 17805023
+        "opsPerSec": 14651548,
+        "avgTimeNs": 77,
+        "samples": 12921640
       }
     },
     "proxy": {
       "conceptual": {
-        "opsPerSec": 23705957,
-        "avgTimeNs": 43,
-        "samples": 23147627
+        "opsPerSec": 17792811,
+        "avgTimeNs": 58,
+        "samples": 17390981
       },
       "production": {
-        "opsPerSec": 19393283,
-        "avgTimeNs": 53,
-        "samples": 18969073
+        "opsPerSec": 13693023,
+        "avgTimeNs": 84,
+        "samples": 11955309
       }
     }
   }
